@@ -19,6 +19,11 @@
 <div align="center">
    📍 Butantã, SP, Brazil
 </div>
+
+<div align="center">
+  🕯️ <a href="https://onde-nada-nasce.vercel.app"><strong>Play Onde Nada Nasce</strong></a><br />
+  🏀 <a href="https://github.com/Wally179/NaQuadra"><strong>Explore&nbsp;Na&nbsp;Quadra</strong></a>
+</div>
 <br />
 
 ---
@@ -39,8 +44,35 @@ This year I have focused on projects with strong technical quality and creative 
 <table width="100%">
   <tr>
     <td width="100%">
+      <h3 align="center">🕯️ Onde Nada Nasce</h3>
+      <p align="center">
+        <a href="https://onde-nada-nasce.vercel.app">
+           <img src="assets/onde-nada-nasce.jpg" width="100%" alt="Tietê bus terminal in the game Onde Nada Nasce, in pixel art, with the text and choices beside it" />
+        </a>
+      </p>
+      <p align="center"><strong>A cosmic horror text RPG set in 1994 Brazil.</strong> Animated pixel art, a d20 that loses its numbers as your sanity drops, and an AI that narrates whatever you choose to write. Chapter 1 is playable on desktop and mobile, in Portuguese.</p>
+      <p align="center"><strong>Angular 19 • TypeScript • Node.js • PostgreSQL • Google Gemini</strong></p>
+      <p align="center">
+        <a href="https://onde-nada-nasce.vercel.app">
+           <img src="https://img.shields.io/badge/Play_now-2E7D32?style=for-the-badge" />
+        </a>
+        <a href="https://github.com/Wally179/onde-nada-nasce">
+           <img src="https://img.shields.io/badge/Access_Repository-E30613?style=for-the-badge&logo=github&logoColor=white" />
+        </a>
+      </p>
+      <p align="center"><sub>The first login can take about 1 minute while the server wakes up.</sub></p>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<table width="100%">
+  <tr>
+    <td width="100%">
       <h3 align="center">🏀 Na Quadra</h3>
       <p align="center"><strong>The Ultimate NBA Tracking Platform.</strong> A Fullstack Monorepo architecture and high-performance ecosystem with Turborepo. Real-Time integration with the ESPN API for live data and Scoreboards.</p>
+      <p align="center">Live scoreboard • Teams and players • Standings • News • Favorites • Glossary</p>
       <p align="center"><strong>Next.js 15 • NestJS • TypeScript • Turborepo • PostgreSQL</strong></p>
       <p align="center">
         <a href="https://github.com/Wally179/NaQuadra">

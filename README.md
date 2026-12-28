@@ -19,6 +19,11 @@
 <div align="center">
    📍 Butantã, SP, Brasil
 </div>
+
+<div align="center">
+  🕯️ <a href="https://onde-nada-nasce.vercel.app"><strong>Jogue Onde Nada Nasce</strong></a><br />
+  🏀 <a href="https://github.com/Wally179/NaQuadra"><strong>Conheça&nbsp;o&nbsp;Na&nbsp;Quadra</strong></a>
+</div>
 <br />
 
 ---
@@ -39,8 +44,35 @@ Neste ano, estive focado em desenvolver projetos de altíssima qualidade técnic
 <table width="100%">
   <tr>
     <td width="100%">
+      <h3 align="center">🕯️ Onde Nada Nasce</h3>
+      <p align="center">
+        <a href="https://onde-nada-nasce.vercel.app">
+           <img src="assets/onde-nada-nasce.jpg" width="100%" alt="Terminal Rodoviário Tietê no jogo Onde Nada Nasce, em pixel art, com o texto e as escolhas ao lado" />
+        </a>
+      </p>
+      <p align="center"><strong>RPG de texto de horror cósmico no Brasil de 1994.</strong> Pixel art animada, um d20 que perde números conforme a sanidade cai e uma IA que narra o que você decidir escrever. O Capítulo 1 já está jogável no computador e no celular.</p>
+      <p align="center"><strong>Angular 19 • TypeScript • Node.js • PostgreSQL • Google Gemini</strong></p>
+      <p align="center">
+        <a href="https://onde-nada-nasce.vercel.app">
+           <img src="https://img.shields.io/badge/Jogar_agora-2E7D32?style=for-the-badge" />
+        </a>
+        <a href="https://github.com/Wally179/onde-nada-nasce">
+           <img src="https://img.shields.io/badge/Acessar_Repositório-E30613?style=for-the-badge&logo=github&logoColor=white" />
+        </a>
+      </p>
+      <p align="center"><sub>O primeiro login pode demorar cerca de 1 minuto, enquanto o servidor acorda.</sub></p>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<table width="100%">
+  <tr>
+    <td width="100%">
       <h3 align="center">🏀 Na Quadra</h3>
       <p align="center"><strong>A Plataforma Definitiva de Acompanhamento da NBA.</strong> Uma arquitetura Monorepo Fullstack e ecossistema de alta performance com Turborepo. Integração Real-Time com a ESPN API para dados reais e Scoreboards ao vivo.</p>
+      <p align="center">Placar ao vivo • Times e atletas • Classificação • Notícias • Favoritos • Glossário</p>
       <p align="center"><strong>Next.js 15 • NestJS • TypeScript • Turborepo • PostgreSQL</strong></p>
       <p align="center">
         <a href="https://github.com/Wally179/NaQuadra">
